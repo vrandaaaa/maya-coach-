@@ -1,0 +1,93 @@
+{
+  "name": "Maya — English Fluency Coach",
+  "short_name": "Maya",
+  "description": "Practice speaking English out loud with Coach Maya: voice roleplays, IELTS mock, 60-second talks and shadowing. Free, private, works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a1512",
+  "theme_color": "#0a1512",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Talk with Maya",
+      "short_name": "Maya",
+      "url": "./?view=roleplay",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Speak your mind (60 seconds)",
+      "short_name": "60 seconds",
+      "url": "./?view=impromptu",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "IELTS Speaking mock",
+      "short_name": "IELTS mock",
+      "url": "./?view=ielts",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Daily speaking test",
+      "short_name": "Daily test",
+      "url": "./?view=daily",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Shadowing studio",
+      "short_name": "Shadowing",
+      "url": "./?view=shadowing",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
